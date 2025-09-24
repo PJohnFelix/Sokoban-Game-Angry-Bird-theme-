@@ -1,0 +1,25 @@
+[gd_scene load_steps=2 format=3 uid="uid://b2rpfjkym8imd"]
+
+[ext_resource type="Script" path="res://game_over_screen.gd" id="1_wj4km"]
+
+[node name="GameOverScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_wj4km")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "GAME OVER!!!!!!!!!"
+
+[node name="RestartButton" type="Button" parent="."]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "							RESTART"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(496, 72)
